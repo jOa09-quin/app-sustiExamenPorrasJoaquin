@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">appPorrasJoaquin</string>
+    <string name="textEdad">Edad</string>
+    <string name="textCodigo">Codigo Mascota</string>
+</resources>
